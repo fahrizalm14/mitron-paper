@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title>MITRAVIA</title>
+  <rect width="128" height="128" rx="28" fill="#102321"/>
+  <path d="M26 93V35h11l19 28 19-28h11v58H74V56L56 82 38 56v37H26Z" fill="#f6f5f0"/>
+  <circle cx="98" cy="32" r="10" fill="#d97706"/>
+</svg>

@@ -1,0 +1,208 @@
+.page {
+  min-height: 100%;
+  color: var(--site-ink);
+}
+
+.hero {
+  position: relative;
+  padding: 6rem 0 4rem;
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(15, 118, 110, 0.1);
+  color: var(--ifm-color-primary-darkest);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.title {
+  margin: 1rem 0;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 0.96;
+  letter-spacing: -0.06em;
+}
+
+.lead {
+  max-width: 48rem;
+  font-size: 1.08rem;
+  color: rgba(23, 48, 43, 0.84);
+}
+
+.ctaRow {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.primaryCta,
+.secondaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 11rem;
+  padding: 0.9rem 1.25rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.primaryCta {
+  background: linear-gradient(135deg, var(--ifm-color-primary), var(--site-accent));
+  color: white;
+}
+
+.secondaryCta {
+  border: 1px solid rgba(23, 48, 43, 0.14);
+  color: var(--site-ink);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.panel {
+  padding: 1.4rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 253, 247, 0.82);
+  border: 1px solid rgba(23, 48, 43, 0.08);
+  box-shadow: 0 18px 50px rgba(16, 35, 33, 0.08);
+}
+
+.panelTitle {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+}
+
+.metricList,
+.chapterList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.metricList li,
+.chapterList li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(23, 48, 43, 0.08);
+}
+
+.metricList li:last-child,
+.chapterList li:last-child {
+  border-bottom: none;
+}
+
+.section {
+  padding: 1rem 0 4rem;
+}
+
+.sectionHeader {
+  margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+  margin-bottom: 0.6rem;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  letter-spacing: -0.05em;
+}
+
+.sectionLead {
+  max-width: 44rem;
+  color: rgba(23, 48, 43, 0.8);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  display: block;
+  height: 100%;
+  padding: 1.4rem;
+  border-radius: 1.3rem;
+  text-decoration: none;
+  color: inherit;
+  background: rgba(255, 253, 247, 0.88);
+  border: 1px solid rgba(23, 48, 43, 0.08);
+  box-shadow: 0 16px 32px rgba(16, 35, 33, 0.06);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px rgba(16, 35, 33, 0.1);
+}
+
+.cardLabel {
+  display: inline-block;
+  margin-bottom: 0.85rem;
+  color: var(--ifm-color-primary-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.cardTitle {
+  margin: 0 0 0.65rem;
+  font-size: 1.2rem;
+}
+
+.cardText {
+  margin: 0;
+  color: rgba(23, 48, 43, 0.8);
+}
+
+.infoStrip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.infoBox {
+  padding: 1.1rem 1.2rem;
+  border-radius: 1.2rem;
+  background: rgba(255, 253, 247, 0.88);
+  border: 1px solid rgba(23, 48, 43, 0.08);
+}
+
+.infoBox h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+}
+
+.infoBox p {
+  margin: 0;
+  color: rgba(23, 48, 43, 0.78);
+}
+
+@media (max-width: 996px) {
+  .heroInner,
+  .cardGrid,
+  .infoStrip {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 4.5rem;
+  }
+}
